@@ -1,0 +1,13 @@
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editores
+.vscode/
+.idea/
+*.swp
+
+# dependencias e logs (o site nao usa build, mas caso algo seja adicionado)
+node_modules/
+*.log

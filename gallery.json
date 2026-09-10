@@ -1,0 +1,282 @@
+[
+ {
+  "src": "work-01",
+  "cat": "neo",
+  "title": "Kitsune e katana",
+  "w": 760,
+  "h": 848
+ },
+ {
+  "src": "work-02",
+  "cat": "neo",
+  "title": "Hannya nas costas",
+  "w": 760,
+  "h": 939
+ },
+ {
+  "src": "work-03",
+  "cat": "sketch",
+  "title": "Cthulhu",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-04",
+  "cat": "neo",
+  "title": "Gueixa e cerejeiras",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-05",
+  "cat": "black",
+  "title": "Ceifador sob a lua",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-06",
+  "cat": "fine",
+  "title": "Meia manga botânica",
+  "w": 760,
+  "h": 934
+ },
+ {
+  "src": "work-07",
+  "cat": "neo",
+  "title": "Cobra e leão",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-08",
+  "cat": "sketch",
+  "title": "Andarilho e a lua",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-09",
+  "cat": "black",
+  "title": "Retrato fragmentado",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-10",
+  "cat": "neo",
+  "title": "Dragão e serpente",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-11",
+  "cat": "sketch",
+  "title": "Ancião caveira",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-12",
+  "cat": "sketch",
+  "title": "Do desenho à pele",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-13",
+  "cat": "black",
+  "title": "Chama e máscara",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-14",
+  "cat": "neo",
+  "title": "Crisântemo sombreado",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-15",
+  "cat": "sketch",
+  "title": "Beijo da caveira",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-16",
+  "cat": "neo",
+  "title": "Dragão entre nuvens",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-17",
+  "cat": "sketch",
+  "title": "Olho em nanquim",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-18",
+  "cat": "sketch",
+  "title": "Boneca de porcelana",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-19",
+  "cat": "black",
+  "title": "Anúbis",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-20",
+  "cat": "neo",
+  "title": "Serpente enrolada",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-21",
+  "cat": "sketch",
+  "title": "Ave em voo",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-22",
+  "cat": "sketch",
+  "title": "Figura reclinada",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-23",
+  "cat": "sketch",
+  "title": "Retrato em linha solta",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-24",
+  "cat": "black",
+  "title": "Máscara e mão",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-25",
+  "cat": "sketch",
+  "title": "Máscara faraônica",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-26",
+  "cat": "sketch",
+  "title": "Véu sobre os olhos",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-27",
+  "cat": "fine",
+  "title": "Rosa de haste longa",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-28",
+  "cat": "sketch",
+  "title": "Guardiã do lobo",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-29",
+  "cat": "black",
+  "title": "Silhueta sólida",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-30",
+  "cat": "sketch",
+  "title": "Silhueta em traço",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-31",
+  "cat": "neo",
+  "title": "Yokai no pescoço",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-32",
+  "cat": "black",
+  "title": "Manto negro",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-33",
+  "cat": "sketch",
+  "title": "Rainha de espinhos",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-34",
+  "cat": "sketch",
+  "title": "Hórus e o estudo",
+  "w": 760,
+  "h": 949
+ },
+ {
+  "src": "work-35",
+  "cat": "fine",
+  "title": "Bússola e magnólias",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-36",
+  "cat": "sketch",
+  "title": "Ascensão",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-37",
+  "cat": "fine",
+  "title": "Olho e lua crescente",
+  "w": 760,
+  "h": 851
+ },
+ {
+  "src": "work-38",
+  "cat": "black",
+  "title": "Retrato em névoa",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-39",
+  "cat": "fine",
+  "title": "Peônia sobre a mão",
+  "w": 760,
+  "h": 950
+ },
+ {
+  "src": "work-40",
+  "cat": "sketch",
+  "title": "Painel anime",
+  "w": 760,
+  "h": 950
+ }
+]
